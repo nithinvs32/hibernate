@@ -1,0 +1,13 @@
+<hibernate-mapping>
+<class name="org.jsp.demo.Employee" table="MyEmployee">
+<id name = "id" column="eID">
+<generator class="identity"/>
+</id>
+<property name = "name" column="eName"/>
+<property name = "phone" column="ePhone" unique="true"/> 
+<property name = "password" column="ePassword"/> 
+<property name = "email" column="Email" unique="true"/> 
+<property name = "designation" column="eDesignation"/> 
+<property name = "salary" column="Salary"/> 
+</class>
+</hibernate-mapping>
